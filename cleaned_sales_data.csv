@@ -1,0 +1,11 @@
+Order_ID,Product,Quantity,Price,City,Revenue
+101,Laptop,2,50000,Pune,100000
+102,Mobile,3,20000,Mumbai,60000
+103,Laptop,1,50000,Pune,50000
+104,Tablet,4,15000,Nashik,60000
+105,Mobile,2,20000,Mumbai,40000
+106,Laptop,1,50000,Pune,50000
+107,Tablet,3,15000,Nashik,45000
+108,Mobile,2,20000,Pune,40000
+109,Laptop,2,50000,Mumbai,100000
+110,Tablet,1,15000,Pune,15000
